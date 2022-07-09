@@ -1,4 +1,4 @@
-Colouring text using my plugins is pretty easy. You have 2 options:
+Colouring text using my plugins is pretty easy. You can use two methods.
 
 ---
 
